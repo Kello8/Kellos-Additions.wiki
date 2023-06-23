@@ -15,13 +15,12 @@ Feel free to look around and get familiar with the features of this mod.
 
 ## Installation Guide
 
-**Download Links**
-
+|| **Download Links** ||
 [CurseForge Downloads Page](https://legacy.curseforge.com/minecraft/mc-mods/kellos-additions/files)
-/ [GitHub Downloads Page](https://github.com/Kello8/Kellos-Additions/releases)
+/ [GitHub Downloads Page](https://github.com/Kello8/Kellos-Additions/releases) ||
 
 
-!! This is a Forge Mod !!
+!! This is a **Forge** Mod !!
 
 In the Changelogs of the Release there is Recommended Forge versions
 
